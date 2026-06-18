@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Databricks local artefacts
+.databricks/
+
+# Delta Lake local tables
+spark-warehouse/
+derby.log
+metastore_db/
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test artefacts
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Logs
+*.log

@@ -1,0 +1,14 @@
+name: crunchyroll-anime-lakehouse
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - pyspark==3.5.0
+    - delta-spark==3.1.0
+    - faker==24.0.0
+    - pytest==7.4.0
+    - black==24.1.1
+    - isort==5.13.2
